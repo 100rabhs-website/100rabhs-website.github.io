@@ -6,13 +6,13 @@
 $(document).ready(function() {
   'use strict';
 
-  // CALCULATE CONSULTATIONS: base 5000 + 400 per month since June 1, 2026
+  // CALCULATE CONSULTATIONS: base 4500 + 200 per month since June 1, 2026
   function calculateCurrentConsultations() {
-    const baseConsultations = 5000;
+    const baseConsultations = 4500;
     const referenceDate = new Date(2026, 5, 1); // June 1, 2026
     const today = new Date();
     const monthsElapsed = Math.floor((today - referenceDate) / (1000 * 60 * 60 * 24 * 30.44));
-    return baseConsultations + (monthsElapsed * 400);
+    return baseConsultations + (monthsElapsed * 200);
   }
   
   function updateConsultationsCount() {
