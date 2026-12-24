@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saurabh Minni — Homepage of the Future (1998)</title>
+<meta name="description" content="Saurabh Minni — software engineer, founder of Sudama Health, open-source builder.">
+<style>
+  :root { --navy:#000080; --blue:#0000ee; --purple:#800080; --lime:#ccff00; --pink:#ff66cc; --paper:#fffdf2; --ink:#111; }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; color:var(--ink); font:16px "Comic Sans MS", "Trebuchet MS", Arial, sans-serif;
+    background-color:#008080;
+    background-image:radial-gradient(#00a0a0 1px, transparent 1px);
+    background-size:4px 4px;
+  }
+  a { color:#0000ee; font-weight:bold; }
+  a:visited { color:#800080; }
+  a:hover { color:#ff0000; background:#ffff00; }
+  .page { width:min(1000px, calc(100% - 20px)); margin:16px auto; border:4px ridge #ddd; background:var(--paper); box-shadow:8px 8px 0 #004b4b; }
+  .top { padding:12px; text-align:center; background:linear-gradient(90deg,#000080,#0000cd,#800080); color:white; border-bottom:4px ridge #ccc; }
+  .top h1 { font-size:clamp(28px,5vw,48px); margin:8px 0 2px; text-shadow:3px 3px #ff00ff; letter-spacing:2px; }
+  .top p { margin:5px 0; }
+  .blink { animation:blink 1s steps(2,start) infinite; color:#ffff00; font-weight:bold; }
+  @keyframes blink { to { visibility:hidden; } }
+  .ticker { padding:7px; background:#ffff00; color:#000080; border-bottom:3px groove #ccc; font-weight:bold; }
+  .layout { display:grid; grid-template-columns:220px minmax(0,1fr); gap:12px; padding:12px; }
+  aside { border:3px ridge #bbb; background:#e8e8ff; padding:10px; align-self:start; }
+  .avatar { width:100%; max-width:170px; display:block; margin:5px auto 10px; border:4px ridge #aaa; background:#ddd; }
+  .status { font-family:monospace; background:#000; color:#00ff00; padding:8px; font-size:12px; overflow-wrap:anywhere; }
+  .navhead { margin:12px 0 5px; padding:4px; background:navy; color:white; font-size:14px; }
+  .nav { list-style:none; padding:0; margin:0; }
+  .nav li { padding:5px 2px; border-bottom:1px dotted #777; }
+  .nav a { display:block; }
+  .main { min-width:0; }
+  .welcome { border:3px ridge #ccc; padding:12px; background:#fff; }
+  h2 { color:navy; font-size:23px; border-bottom:3px double #000080; padding-bottom:5px; }
+  h3 { color:#800080; margin-bottom:5px; }
+  .stamp { display:inline-block; padding:5px 8px; border:2px dashed #f0f; color:#800080; font:bold 12px monospace; transform:rotate(-2deg); margin:5px; background:#fff; }
+  .section { margin-top:14px; padding:12px; border:3px ridge #bbb; background:#fff; scroll-margin-top:10px; }
+  .section:nth-of-type(even) { background:#fffde1; }
+  .stats { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:12px 0; }
+  .stat { text-align:center; border:2px inset #ddd; padding:10px; background:#e6ffff; }
+  .stat strong { display:block; color:#000080; font-size:24px; }
+  .project { border:2px dotted #999; padding:9px; margin:9px 0; background:#f8f8ff; }
+  .project h3 { margin-top:0; }
+  .tag { display:inline-block; background:#ccffcc; border:1px solid #008000; padding:2px 5px; font:12px monospace; margin:2px; }
+  .footer { text-align:center; padding:14px; background:#000080; color:white; border-top:4px ridge #ccc; font-size:13px; }
+  .footer a { color:#ffff00; }
+  .tiny { font-size:12px; }
+  hr { border:0; border-top:3px groove #aaa; margin:14px 0; }
+  @media(max-width:650px) { .layout { grid-template-columns:1fr; } aside { order:0; } .main { order:1; } .stats { grid-template-columns:1fr 1fr; } }
+  @media(prefers-reduced-motion:reduce) { .blink { animation:none; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <div class="stamp">★ PERSONAL HOMEPAGE ★</div>
+    <h1>SAURABH MINNI</h1>
+    <p><b>Founder • Engineer • Open-Source Craftsman</b></p>
+    <p class="blink">✦ Welcome to my corner of the World Wide Web! ✦</p>
+  </header>
+  <div class="ticker"><marquee behavior="scroll" direction="left" scrollamount="4">🚀 Building useful things with software &nbsp; • &nbsp; Founder at Sudama Health &nbsp; • &nbsp; Ex-Google / Ex-Intuit &nbsp; • &nbsp; Bengaluru, India &nbsp; • &nbsp; Thanks for stopping by!</marquee></div>
+
+  <div class="layout">
+    <aside>
+      <img class="avatar" src="https://100rabh.com/" alt="Saurabh Minni — profile image" onerror="this.style.display='none'">
+      <div style="text-align:center"><b>SAURABH'S WEB ZONE</b><br><span class="tiny">Since the internet was fun</span></div>
+      <p class="status">[ STATUS: ONLINE ]<br>LOCATION: BENGALURU, IN<br>UTC OFFSET: +05:30<br>NODE: saurabh-minni</p>
+      <div class="navhead">/// NAVIGATION ///</div>
+      <ul class="nav">
+        <li><a href="#intro">⌂ Home / Intro</a></li>
+        <li><a href="#ventures">✚ Sudama Health</a></li>
+        <li><a href="#lab">⚙ The Lab</a></li>
+        <li><a href="#chronicles">✎ Chronicles</a></li>
+        <li><a href="https://github.com/the100rabh">⌘ GitHub</a></li>
+        <li><a href="https://blog.100rabh.com">▤ Blog Archive</a></li>
+      </ul>
+      <div class="navhead">/// WEB BADGES ///</div>
+      <div style="text-align:center">
+        <div class="stamp">HAND-CRAFTED<br>WITH CURIOSITY</div>
+        <div class="stamp">OPEN SOURCE<br>INSIDE</div>
+        <div class="stamp">BENGALURU<br>INDIA</div>
+      </div>
+      <hr>
+      <p class="tiny"><b>Best viewed with:</b><br>Curiosity 2.0+<br>Resolution: any size<br>JavaScript: optional-ish</p>
+    </aside>
+
+    <main class="main">
+      <section class="welcome" id="intro">
+        <h2>Welcome, Netizen! 👋</h2>
+        <p>I'm a software engineer, full-stack architect, and open-source craftsman with over two decades of experience building and scaling software systems at technology companies including Google, Adobe, and Intuit.</p>
+        <p>These days I'm the founder of <b>Sudama Health</b>, bringing together telemedicine workflows and local clinical infrastructure to make quality healthcare more accessible. When I'm not working on healthcare, I'm tinkering with local LLMs, edge hardware, open-source tools, and educational games.</p>
+        <p><span class="stamp">USER FIRST</span><span class="stamp">BUILD • LEARN • REPEAT</span></p>
+      </section>
+
+      <section class="section" id="ventures">
+        <h2>01. Sudama Health — Rural Telemedicine</h2>
+        <p><b>Mission:</b> Bridge the rural-urban healthcare divide with modern clinics, nurse-assisted workflows, and connected technology that makes remote doctor consultations work smoothly.</p>
+        <div class="stats">
+          <div class="stat"><strong>8,000+</strong>Patient consultations completed</div>
+          <div class="stat"><strong>100%</strong>Custom telemedicine &amp; EMR integration</div>
+        </div>
+        <p>We build efficient clinics staffed by nurses and powered by custom remote-care technology. Our platform is designed around patient comfort, physician convenience, and practical scalability—not forcing clinicians into rigid software.</p>
+        <p><b>Grand vision:</b> Healthcare accessible to everyone, wherever they are.</p>
+        <p><a href="https://sudama.health">Visit Sudama Health »</a></p>
+      </section>
+
+      <section class="section" id="lab">
+        <h2>02. The Laboratory ⚗</h2>
+        <p>Experiments, utilities, and open-source artifacts from the workbench. Some are practical; some started with “wouldn't it be cool if…”.</p>
+        <div class="project">
+          <h3>🎮 Educational Games for Kids</h3>
+          Static HTML5 learning platforms that gamify arithmetic and language acquisition—built for my kids and iterated with a little LLM prompt-engineering.
+          <p><span class="tag">HTML5</span><span class="tag">JavaScript</span><span class="tag">CSS3</span><span class="tag">PEDAGOGICAL</span></p>
+          <a href="https://apps.100rabh.com">Explore the Apps »</a>
+        </div>
+        <div class="project">
+          <h3>🌐 Mastodon-to-Bluesky Cross-Poster</h3>
+          A lean Go utility optimized for legacy, resource-constrained ARMv7 devices such as the Raspberry Pi.
+          <p><span class="tag">Golang</span><span class="tag">CLI</span><span class="tag">SOCIAL WEB</span></p>
+          <a href="https://github.com/the100rabh">Find it on GitHub »</a>
+        </div>
+        <div class="project">
+          <h3>🐳 Docker App Builder</h3>
+          A Linux desktop app for defining, building, and running Docker containers through a GUI—with Terminal, Background, and GUI App modes.
+          <p><span class="tag">Docker</span><span class="tag">Python</span><span class="tag">LOCAL CLOUD</span></p>
+          <a href="https://github.com/the100rabh">Find it on GitHub »</a>
+        </div>
+      </section>
+
+      <section class="section" id="chronicles">
+        <h2>03. Chronicles 📟</h2>
+        <p>Thoughts on engineering, culture, and the mechanics of the future. Notes from the intersection of software, people, and things worth building.</p>
+        <div class="project">
+          <h3>📰 Blog Archive</h3>
+          Browse the full collection of posts and long-form writing.
+          <p><a href="https://blog.100rabh.com">Read the Full Archive »</a></p>
+        </div>
+        <div class="project">
+          <h3>🛰 Fediverse / Social</h3>
+          Find updates, ideas, and conversations across the social web.
+          <p><a href="https://github.com/the100rabh">GitHub »</a></p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <footer class="footer">
+    <p>© 2026 Saurabh Minni • Made with curiosity, not corporate templates.</p>
+    <p><a href="https://github.com/the100rabh">GitHub</a> &nbsp;|&nbsp; <a href="https://blog.100rabh.com">Blog</a> &nbsp;|&nbsp; <a href="https://apps.100rabh.com">Apps</a></p>
+    <p class="tiny">You are visitor # <b>∞</b> (the counter is a vibe, not analytics)</p>
+  </footer>
+</div>
+</body>
+</html>
